@@ -1,0 +1,27 @@
+:root {
+  --ocean-deep: #0a1628;
+  --ocean-mid: #0d2444;
+  --ocean-surface: #1a3a5c;
+  --biolume: #00e5ff;
+  --biolume-dim: #00b8cc;
+  --scale-yellow: #f5c842;
+  --foam: #e8f4f8;
+  --text-primary: #e8f4f8;
+  --text-muted: #7aa8c4;
+  --success: #4ade80;
+  --warning: #fb923c;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  background: var(--ocean-deep);
+  color: var(--text-primary);
+  font-family: 'Space Mono', monospace;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ocean-deep); }
+::-webkit-scrollbar-thumb { background: var(--ocean-surface); border-radius: 3px; }
